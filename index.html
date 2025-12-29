@@ -578,13 +578,17 @@
 
             // Reset classes
             waterEl.classList.remove('low', 'medium', 'high');
+            textEl.classList.remove('text-slate-800', 'text-red-500', 'text-amber-500', 'text-emerald-500');
 
             if (safeLevel < 25) {
                 waterEl.classList.add('low');
+                textEl.classList.add('text-red-600');
             } else if (safeLevel < 75) {
                 waterEl.classList.add('medium');
+                textEl.classList.add('text-amber-600');
             } else {
                 waterEl.classList.add('high');
+                textEl.classList.add('text-emerald-600');
             }
 
             waterEl.style.height = `${safeLevel}%`;
