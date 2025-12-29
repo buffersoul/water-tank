@@ -125,12 +125,83 @@
             height: 32px;
         }
 
-        .wave-back {
-            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%237dd3fc' opacity='0.25' d='M0,30 C180,25 280,35 400,30 C520,25 620,35 750,30 C880,25 980,35 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
-            animation: wave-anim 20s ease-in-out infinite;
-            z-index: 1;
-            top: -20px;
-            height: 35px;
+        /* Wave Variants per Color State */
+        /* --- Default Blue (Fallback) included in base classes --- */
+
+        /* --- Low Level (RED) --- */
+        .water.low {
+            background: linear-gradient(to bottom,
+                    rgba(248, 113, 113, 0.9) 0%,
+                    rgba(239, 68, 68, 0.95) 30%,
+                    rgba(220, 38, 38, 1) 70%,
+                    rgba(153, 27, 27, 1) 100%);
+            box-shadow:
+                0 -10px 30px rgba(239, 68, 68, 0.4),
+                inset 0 10px 20px rgba(255, 255, 255, 0.2),
+                inset 0 -10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .water.low .wave-front {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23ef4444' opacity='0.6' d='M0,30 C150,35 200,25 300,30 C400,35 500,25 600,30 C700,35 800,25 900,30 C1000,35 1050,25 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.low .wave-mid {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23f87171' opacity='0.4' d='M0,30 C200,40 300,20 450,30 C600,40 700,20 850,30 C1000,40 1100,20 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.low .wave-back {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23fca5a5' opacity='0.25' d='M0,30 C180,25 280,35 400,30 C520,25 620,35 750,30 C880,25 980,35 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+
+        /* --- Medium Level (YELLOW/AMBER) --- */
+        .water.medium {
+            background: linear-gradient(to bottom,
+                    rgba(251, 191, 36, 0.9) 0%,
+                    rgba(245, 158, 11, 0.95) 30%,
+                    rgba(217, 119, 6, 1) 70%,
+                    rgba(146, 64, 14, 1) 100%);
+            box-shadow:
+                0 -10px 30px rgba(245, 158, 11, 0.4),
+                inset 0 10px 20px rgba(255, 255, 255, 0.2),
+                inset 0 -10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .water.medium .wave-front {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23f59e0b' opacity='0.6' d='M0,30 C150,35 200,25 300,30 C400,35 500,25 600,30 C700,35 800,25 900,30 C1000,35 1050,25 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.medium .wave-mid {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23fbbf24' opacity='0.4' d='M0,30 C200,40 300,20 450,30 C600,40 700,20 850,30 C1000,40 1100,20 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.medium .wave-back {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%23fcd34d' opacity='0.25' d='M0,30 C180,25 280,35 400,30 C520,25 620,35 750,30 C880,25 980,35 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        /* --- High Level (GREEN) --- */
+        .water.high {
+            background: linear-gradient(to bottom,
+                    rgba(52, 211, 153, 0.9) 0%,
+                    rgba(16, 185, 129, 0.95) 30%,
+                    rgba(5, 150, 105, 1) 70%,
+                    rgba(6, 78, 59, 1) 100%);
+            box-shadow:
+                0 -10px 30px rgba(16, 185, 129, 0.4),
+                inset 0 10px 20px rgba(255, 255, 255, 0.2),
+                inset 0 -10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .water.high .wave-front {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%2310b981' opacity='0.6' d='M0,30 C150,35 200,25 300,30 C400,35 500,25 600,30 C700,35 800,25 900,30 C1000,35 1050,25 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.high .wave-mid {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%2334d399' opacity='0.4' d='M0,30 C200,40 300,20 450,30 C600,40 700,20 850,30 C1000,40 1100,20 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
+        }
+
+        .water.high .wave-back {
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3e%3cpath fill='%236ee7b7' opacity='0.25' d='M0,30 C180,25 280,35 400,30 C520,25 620,35 750,30 C880,25 980,35 1200,30 L1200,60 L0,60 Z' /%3e%3c/svg%3e");
         }
 
         @keyframes wave-anim {
@@ -423,7 +494,7 @@
                         <div
                             class="absolute inset-0 z-20 flex flex-col items-center justify-center pointer-events-none">
                             <span id="tank-level-text"
-                                class="text-3xl font-bold text-slate-800 drop-shadow-sm bg-white/80 px-2 py-1 rounded backdrop-blur-sm shadow-sm">0%</span>
+                                class="text-3xl font-bold text-slate-800 drop-shadow-md">0%</span>
                         </div>
 
                         <!-- Measurement marks on side -->
@@ -504,6 +575,17 @@
             const textEl = document.getElementById('tank-level-text');
 
             const safeLevel = Math.max(0, Math.min(100, Number(level)));
+
+            // Reset classes
+            waterEl.classList.remove('low', 'medium', 'high');
+
+            if (safeLevel < 25) {
+                waterEl.classList.add('low');
+            } else if (safeLevel < 75) {
+                waterEl.classList.add('medium');
+            } else {
+                waterEl.classList.add('high');
+            }
 
             waterEl.style.height = `${safeLevel}%`;
             textEl.innerText = `${safeLevel.toFixed(1)}%`;
